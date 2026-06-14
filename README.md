@@ -237,14 +237,15 @@ npm run preview
 
 Algumas decisões tomadas durante o desenvolvimento:
 
-- Foi utilizado o template `react-ts` do Vite para trabalhar com React e TypeScript.
-- O Bootstrap foi utilizado como principal recurso de layout e estilização.
-- O cabeçalho e o rodapé foram mantidos diretamente no `App.tsx`, pois são elementos estruturais da tela e não precisam ser reutilizados neste momento.
-- Os componentes reutilizáveis foram separados na pasta `src/components`.
-- Os dados foram simulados diretamente no `App.tsx`, pois ainda não há integração com API ou banco de dados.
-- Os gráficos foram implementados com JSX e Bootstrap, sem biblioteca externa de gráficos, para manter o foco nos fundamentos da aula.
-- A paleta de cores foi alinhada com a landing page anterior do TCC, usando verde institucional como cor principal.
-- Foram incluídos comentários explicativos no código para facilitar a leitura e demonstrar as decisões técnicas.
+- Foi utilizado o template `react-ts` do Vite para trabalhar com React e TypeScript;
+- O Bootstrap foi utilizado como principal recurso de layout e estilização;
+- O cabeçalho e o rodapé foram mantidos diretamente no `App.tsx`, pois são elementos estruturais da tela e não precisam ser reutilizados neste momento;
+- Os componentes reutilizáveis foram separados na pasta `src/components`;
+- Os dados foram simulados diretamente no `App.tsx`, pois ainda não há integração com API ou banco de dados;
+- Os gráficos foram implementados com JSX e Bootstrap, sem biblioteca externa de gráficos, para manter o foco nos fundamentos da aula;
+- A paleta de cores foi alinhada com a landing page anterior do TCC, usando verde institucional como cor principal;
+- Foram incluídos comentários explicativos no código para facilitar a leitura e demonstrar as decisões técnicas;
+- A publicação foi realizada com GitHub Pages, utilizando o pacote `gh-pages` para enviar a pasta `dist` para a branch `gh-pages`.
 
 ---
 
@@ -324,3 +325,6 @@ Essa publicação permite visualizar o protótipo diretamente pelo navegador, se
 - Bootstrap Badges: https://getbootstrap.com/docs/5.3/components/badge/
 - Bootstrap Progress: https://getbootstrap.com/docs/5.3/components/progress/
 - Repositório da aula: https://github.com/lucaslattari/tec_front_end---aula-4
+- GitHub Pages - Configuring a publishing source: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+- Vite - Static Deploy / GitHub Pages: https://vite.dev/guide/static-deploy
+- gh-pages - npm package: https://www.npmjs.com/package/gh-pages
