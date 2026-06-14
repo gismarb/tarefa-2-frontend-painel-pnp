@@ -301,7 +301,19 @@ Este projeto está licenciado sob os termos da licença MIT.
 
 ---
 
-## 16. Referências Técnicas
+## 16. Página Publicada
+
+O projeto também foi publicado utilizando GitHub Pages.
+
+Acesse em:
+
+https://gismarb.github.io/tarefa-2-frontend-painel-pnp/
+
+Essa publicação permite visualizar o protótipo diretamente pelo navegador, sem necessidade de executar o projeto localmente.
+
+---
+
+## 17. Referências Técnicas
 
 - React Docs: https://react.dev
 - TypeScript Docs: https://www.typescriptlang.org/docs/
